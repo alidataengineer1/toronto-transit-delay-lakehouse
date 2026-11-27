@@ -1,0 +1,9 @@
+# Local demo + tests (no JVM required)
+pandas>=2.0
+pyarrow>=14
+pytest>=8
+
+# Spark pipeline (src/pipeline_spark.py) -- run on Databricks or a Spark 3.x
+# environment with a JVM; not needed for the local demo or the tests.
+# pyspark>=3.5
+# delta-spark>=3.2
